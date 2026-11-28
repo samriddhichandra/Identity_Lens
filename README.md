@@ -1,3 +1,5 @@
+	
+
 # Face Recognition GUI
 
 A local desktop application for collecting face images, training an OpenCV LBPH face recognizer, and checking a live webcam feed. Optional tools estimate facial expression, age range, and gender class.
@@ -9,15 +11,45 @@ A local desktop application for collecting face images, training an OpenCV LBPH 
 - Live face verification
 - Optional emotion and age/gender estimates
 
+## How it works
+
+### User workflow
+
+```mermaid
+flowchart LR
+    A[Launch GUI] --> B[Enroll subject]
+    B --> C[Capture face images]
+    C --> D[Train LBPH classifier]
+    D --> E[Select subject]
+    E --> F[Verify with webcam]
+```
+
+### Application components
+
+```mermaid
+flowchart TD
+    GUI[Tkinter GUI]
+    GUI --> Capture[Webcam capture]
+    Capture --> Dataset[(Local face dataset)]
+    Dataset --> Trainer[LBPH trainer]
+    Trainer --> Classifier[(Local classifier)]
+    Classifier --> Verify[Live identity verification]
+    GUI --> Optional[Optional predictions]
+    Optional --> Emotion[Emotion model]
+    Optional --> Demographic[Age and gender models]
+    Download[Model downloader] --> Emotion
+    Download --> Demographic
+```
+
 ## Screenshots
 
-| Home | Enrollment | Identity check |
-| --- | --- | --- |
-| ![Home screen](accet/Screenshot%202026-11-28%20122626.png) | ![Enrollment screen](accet/Screenshot%202026-11-28%20122643.png) | ![Identity check screen](accet/Screenshot%202026-11-28%20122711.png) |
+| Home                                                         | Enrollment                                                         | Identity check                                                         |
+| ------------------------------------------------------------ | ------------------------------------------------------------------ | ---------------------------------------------------------------------- |
+| ![Home screen](<accet/Screenshot%202026-11-28%20122626.png>) | ![Enrollment screen](<accet/Screenshot%202026-11-28%20122643.png>) | ![Identity check screen](<accet/Screenshot%202026-11-28%20122711.png>) |
 
-| Emotion recognition | Age and gender estimate | Emotion recognition preview |
-| --- | --- | --- |
-| ![Emotion recognition](accet/Screenshot%202026-11-28%20131523.png) | ![Age and gender estimate](accet/Screenshot%202026-11-28%20131632.png) | ![Emotion recognition preview](accet/Screenshot%202026-11-28%20131729.png) |
+| Emotion recognition                                                  | Age and gender estimate                                                  | Emotion recognition preview                                                  |
+| -------------------------------------------------------------------- | ------------------------------------------------------------------------ | ---------------------------------------------------------------------------- |
+| ![Emotion recognition](<accet/Screenshot%202026-11-28%20131523.png>) | ![Age and gender estimate](<accet/Screenshot%202026-11-28%20131632.png>) | ![Emotion recognition preview](<accet/Screenshot%202026-11-28%20131729.png>) |
 
 ## Requirements
 
@@ -73,15 +105,15 @@ This keeps the local files in place while untracking them. If a repository has a
 
 ## Project files
 
-| File | Purpose |
-| --- | --- |
-| `app-gui.py` | Main desktop interface |
-| `create_dataset.py` | Webcam face capture |
-| `create_classifier.py` | LBPH model training |
-| `Detector.py` | Live face verification |
+| File                     | Purpose                                     |
+| ------------------------ | ------------------------------------------- |
+| `app-gui.py`           | Main desktop interface                      |
+| `create_dataset.py`    | Webcam face capture                         |
+| `create_classifier.py` | LBPH model training                         |
+| `Detector.py`          | Live face verification                      |
 | `gender_prediction.py` | Optional emotion and age/gender predictions |
-| `download_models.py` | Downloads optional pretrained model files |
-| `END_TO_END_MANUAL.md` | Detailed user guide |
+| `download_models.py`   | Downloads optional pretrained model files   |
+| `END_TO_END_MANUAL.md` | Detailed user guide                         |
 
 ## Troubleshooting
 
