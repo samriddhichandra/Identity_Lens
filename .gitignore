@@ -51,10 +51,13 @@ dist/
 *.bmp
 *.webp
 
-# README UI screenshots (no webcam or personal data)
+# Selected screenshots embedded in the README
 !/accet/Screenshot 2026-11-28 122626.png
 !/accet/Screenshot 2026-11-28 122643.png
 !/accet/Screenshot 2026-11-28 122711.png
+!/accet/Screenshot 2026-11-28 131523.png
+!/accet/Screenshot 2026-11-28 131632.png
+!/accet/Screenshot 2026-11-28 131729.png
 
 # Unused legacy images. Keep icon.ico: the GUI loads it as its window icon.
 /2.png

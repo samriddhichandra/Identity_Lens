@@ -15,6 +15,10 @@ A local desktop application for collecting face images, training an OpenCV LBPH 
 | --- | --- | --- |
 | ![Home screen](accet/Screenshot%202026-11-28%20122626.png) | ![Enrollment screen](accet/Screenshot%202026-11-28%20122643.png) | ![Identity check screen](accet/Screenshot%202026-11-28%20122711.png) |
 
+| Emotion recognition | Age and gender estimate | Emotion recognition preview |
+| --- | --- | --- |
+| ![Emotion recognition](accet/Screenshot%202026-11-28%20131523.png) | ![Age and gender estimate](accet/Screenshot%202026-11-28%20131632.png) | ![Emotion recognition preview](accet/Screenshot%202026-11-28%20131729.png) |
+
 ## Requirements
 
 - Windows 10/11
