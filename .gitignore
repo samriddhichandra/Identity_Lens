@@ -1,0 +1,66 @@
+# Python bytecode and test/tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and package/build output
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Local configuration and editor state
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Biometric data, enrolled names, trained classifiers, and downloaded models
+/data/
+/nameslist.txt
+*.caffemodel
+*.h5
+*.hdf5
+*.onnx
+*.pth
+*.pt
+*.tflite
+
+# Runtime logs and generated output
+*.log
+/outputs/
+/results/
+/screenshots/
+/end.png
+
+# Raster images are not tracked in this app (face photos and screenshots)
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.webp
+
+# README UI screenshots (no webcam or personal data)
+!/accet/Screenshot 2026-11-28 122626.png
+!/accet/Screenshot 2026-11-28 122643.png
+!/accet/Screenshot 2026-11-28 122711.png
+
+# Unused legacy images. Keep icon.ico: the GUI loads it as its window icon.
+/2.png
+/homepagepic.png
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
