@@ -1,0 +1,4 @@
+# Install after requirements.txt to enable the emotion recognition model.
+# Age/gender prediction uses OpenCV and does not need TensorFlow.
+numpy>=1.26,<2.2
+tensorflow>=2.15,<2.22
