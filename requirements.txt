@@ -1,0 +1,4 @@
+# Main GUI, face capture, and LBPH recognition (use Python 3.10 or 3.11).
+opencv-contrib-python>=4.8,<5
+Pillow>=9.0
+numpy>=1.23
